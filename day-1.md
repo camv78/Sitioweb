@@ -35,9 +35,9 @@ ffmpeg =i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output
 
 # Images
 
-|[Mona the Octocat](ubiquitous-octo/original.png)
+![Mona the Octocat](ubiquitous-octo/original.png)
 
-|[Mona the Octocat](https://octodex.github.com/images/original.png)
+![Mona the Octocat](https://octodex.github.com/images/original.png)
 
 
 
